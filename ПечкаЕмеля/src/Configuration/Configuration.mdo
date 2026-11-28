@@ -48,6 +48,8 @@
   <roles>Role.Экспедитор</roles>
   <commonModules>CommonModule.РаботаСПользователями</commonModules>
   <commonModules>CommonModule.ЗаказыСервер</commonModules>
+  <commonModules>CommonModule.ПодтверждениеЗаказов</commonModules>
+  <scheduledJobs>ScheduledJob.ПодтверждениеЗаказов</scheduledJobs>
   <constants>Constant.НаименованиеПредприятия</constants>
   <constants>Constant.ИННКПППредприятия</constants>
   <constants>Constant.АдресПредприятия</constants>
@@ -62,6 +64,7 @@
   <enums>Enum.ВидыНоменклатуры</enums>
   <enums>Enum.ЕдиницыИзмерения</enums>
   <enums>Enum.УровниДоступа</enums>
+  <reports>Report.НеподтвержденныеЗаказы</reports>
   <dataProcessors>DataProcessor.РабочееМестоМенеджераЗаказов</dataProcessors>
   <informationRegisters>InformationRegister.ЦеныПродукции</informationRegisters>
   <informationRegisters>InformationRegister.ШаблоныЗаказов</informationRegisters>

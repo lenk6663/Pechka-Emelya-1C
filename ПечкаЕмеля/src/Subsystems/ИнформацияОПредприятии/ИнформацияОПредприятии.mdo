@@ -26,4 +26,6 @@
   <content>CommonModule.ЗаказыСервер</content>
   <content>Document.ЗаказКлиента</content>
   <content>DataProcessor.РабочееМестоМенеджераЗаказов</content>
+  <content>CommonModule.ПодтверждениеЗаказов</content>
+  <content>Report.НеподтвержденныеЗаказы</content>
 </mdclass:Subsystem>

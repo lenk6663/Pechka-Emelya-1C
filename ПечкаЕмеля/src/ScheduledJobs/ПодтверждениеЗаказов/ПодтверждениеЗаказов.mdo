@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3fd5b5d4-bf54-5c87-8d2a-4e68e3a08d21">
+  <name>ПодтверждениеЗаказов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Подтверждение заказов клиентов</value>
+  </synonym>
+  <methodName>CommonModule.ПодтверждениеЗаказов.ПодтвердитьЗаказы</methodName>
+  <description>Подтверждение заказов клиентов</description>
+  <use>true</use>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>
