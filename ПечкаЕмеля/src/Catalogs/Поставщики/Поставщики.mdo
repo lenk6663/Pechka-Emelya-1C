@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ca249f71-d082-5780-9b97-13f229fba45d">
+  <producedTypes>
+    <objectType typeId="a92416c9-336d-5625-bfd8-9fdd5db94199" valueTypeId="8ce33a96-6c88-566b-bf5a-7304d5ce0461"/>
+    <refType typeId="8ed8f2a1-1854-526c-aa10-5363f32754da" valueTypeId="27381d82-411c-5563-b33e-67e873a65f91"/>
+    <selectionType typeId="52f6a7dd-64d3-5203-9cbf-aaa1304fb047" valueTypeId="d090b59c-a7e6-571a-92c0-00ff77d93a2e"/>
+    <listType typeId="3b71ee35-35b5-5c8f-9756-4a9c89d4573f" valueTypeId="4ce36b60-fa4f-54a8-8ef1-1effc7278895"/>
+    <managerType typeId="958a7b22-cef6-5052-a90b-916a0d2e49f8" valueTypeId="4e91efc3-0ef6-5a99-b953-2c38ccface3b"/>
+  </producedTypes>
+  <name>Поставщики</name>
+  <synonym>
+    <key>ru</key>
+    <value>Поставщики</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Поставщики.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Поставщики.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="fe94acfb-c490-53d9-bd3c-f06fcfaf78cf">
+    <name>ИННКПП</name>
+    <synonym>
+      <key>ru</key>
+      <value>ИНН/КПП</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>21</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+  <attributes uuid="ec2e9cf5-7b0e-5aab-ba43-e0d736a261a7">
+    <name>Адрес</name>
+    <synonym>
+      <key>ru</key>
+      <value>Адрес</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>250</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+  <attributes uuid="dfdc8e34-0b49-5ff2-8391-956f501adb1a">
+    <name>Телефон</name>
+    <synonym>
+      <key>ru</key>
+      <value>Телефон</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>16</length>
+      </stringQualifiers>
+    </type>
+    <mask>+7(999) 999 9999</mask>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+</mdclass:Catalog>

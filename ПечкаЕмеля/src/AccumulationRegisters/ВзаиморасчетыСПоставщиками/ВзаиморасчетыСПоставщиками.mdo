@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ce480a1d-bbe0-508c-8485-ddaa14c145a3">
+  <producedTypes>
+    <selectionType typeId="e3e30719-da96-572f-9cbe-cb90b4ff2f89" valueTypeId="3c1f7d3b-0f51-5996-ba7a-c323440b466e"/>
+    <listType typeId="7df4a387-654e-5d77-90c5-ca4a195a2b85" valueTypeId="1dabab7c-766b-54e3-a253-b02ebe06031b"/>
+    <managerType typeId="93f6293c-6db2-5e61-a7af-a4e00c033b26" valueTypeId="34401911-dfc6-514d-87e5-88fc50a758ee"/>
+    <recordSetType typeId="5c8df442-72b6-5c8d-a3ae-1ab8264ac4dd" valueTypeId="a68f4daf-89b4-5acb-91c8-445aee7b0e93"/>
+    <recordKeyType typeId="2942c245-c15f-5661-87e1-7048a1a943ff" valueTypeId="7a3d90dc-0040-540c-901a-347d15314632"/>
+    <recordType typeId="fd8792e0-d08d-517d-a024-6d66b6abaf9d" valueTypeId="1fb19c3f-e739-5718-b697-e6a579427652"/>
+  </producedTypes>
+  <name>ВзаиморасчетыСПоставщиками</name>
+  <synonym>
+    <key>ru</key>
+    <value>Взаиморасчеты с поставщиками</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="b3f5c437-71ec-5cf9-9715-45cbc64adc12">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма долга</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="9288b2a5-f82b-5e89-b163-4d21c506f0fc">
+    <name>Поставщик</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поставщик</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Поставщики</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </dimensions>
+</mdclass:AccumulationRegister>
