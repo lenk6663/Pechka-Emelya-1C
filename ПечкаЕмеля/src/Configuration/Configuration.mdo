@@ -65,6 +65,7 @@
   <documents>Document.ВыпускПродукции</documents>
   <documents>Document.ПриходнаяНакладная</documents>
   <documents>Document.ОплатаПоставщику</documents>
+  <documents>Document.СпецификацияПродукции</documents>
   <enums>Enum.ВидыНоменклатуры</enums>
   <enums>Enum.ЕдиницыИзмерения</enums>
   <enums>Enum.УровниДоступа</enums>

@@ -36,4 +36,5 @@
   <content>AccumulationRegister.ВзаиморасчетыСПоставщиками</content>
   <content>Document.ПриходнаяНакладная</content>
   <content>Document.ОплатаПоставщику</content>
+  <content>Document.СпецификацияПродукции</content>
 </mdclass:Subsystem>

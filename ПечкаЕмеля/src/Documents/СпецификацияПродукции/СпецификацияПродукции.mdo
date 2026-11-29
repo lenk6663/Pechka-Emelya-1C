@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7c643ebc-1d3b-5e09-b17a-7255e4846f88">
+  <producedTypes>
+    <objectType typeId="aec0e3b4-65ca-5baa-bda4-23cda7b4b6e5" valueTypeId="81924536-126f-5eb8-b973-8cc59124bb5b"/>
+    <refType typeId="af329dfb-006f-5f2b-8c99-3df95263343a" valueTypeId="3d62ddc7-9336-5634-9cc7-ddaf54fb82db"/>
+    <selectionType typeId="d53e1900-fa43-53f9-9e22-be23cbc7fef2" valueTypeId="e8b5e090-f635-5e80-9edc-5ba1e0cf3682"/>
+    <listType typeId="92692964-b3b1-5277-a445-d20747d71132" valueTypeId="aed03fb9-1808-523c-be5e-ad914f65be18"/>
+    <managerType typeId="24a0296e-cbc7-579b-81bc-ddef596e0b25" valueTypeId="312850ef-42ae-52be-8cff-31c9269b4691"/>
+  </producedTypes>
+  <name>СпецификацияПродукции</name>
+  <synonym>
+    <key>ru</key>
+    <value>Спецификация продукции</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.СпецификацияПродукции.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <posting>Deny</posting>
+  <realTimePosting>Deny</realTimePosting>
+  <attributes uuid="54ce564b-27ca-5b61-903e-7df00d9c4033">
+    <name>Продукт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Продукт</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ПродукцияИМатериалы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </attributes>
+  <attributes uuid="6b0ec026-8e90-5dda-a844-a2713c38ead3">
+    <name>КоличествоПродукта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество продукта</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>3</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <tabularSections uuid="27c8d5d5-4008-550d-8571-1bb6d8a46d47">
+    <producedTypes>
+      <objectType typeId="0de6fed2-2313-5ddf-a473-206c815930cf" valueTypeId="8f5b06a8-8bfd-570a-b76a-f1d0fdee65cf"/>
+      <rowType typeId="14563869-76e0-5982-8d70-33226804ae8b" valueTypeId="604bfcaf-782b-5c7a-89c7-9e4553c49480"/>
+    </producedTypes>
+    <name>Материалы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Материалы</value>
+    </synonym>
+    <fillChecking>ShowError</fillChecking>
+    <attributes uuid="062b8ffd-2ab0-560d-9204-eb37db8ef857">
+      <name>Материал</name>
+      <synonym>
+        <key>ru</key>
+        <value>Материал</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ПродукцияИМатериалы</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+    </attributes>
+    <attributes uuid="ea31b379-d420-5db7-a25f-55ede8043b5a">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>3</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>
