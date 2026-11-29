@@ -60,8 +60,11 @@
   <catalogs>Catalog.ПродукцияИМатериалы</catalogs>
   <catalogs>Catalog.ТранспортныеСредства</catalogs>
   <catalogs>Catalog.Сотрудники</catalogs>
+  <catalogs>Catalog.Поставщики</catalogs>
   <documents>Document.ЗаказКлиента</documents>
   <documents>Document.ВыпускПродукции</documents>
+  <documents>Document.ПриходнаяНакладная</documents>
+  <documents>Document.ОплатаПоставщику</documents>
   <enums>Enum.ВидыНоменклатуры</enums>
   <enums>Enum.ЕдиницыИзмерения</enums>
   <enums>Enum.УровниДоступа</enums>
@@ -71,4 +74,6 @@
   <informationRegisters>InformationRegister.ЦеныПродукции</informationRegisters>
   <informationRegisters>InformationRegister.ШаблоныЗаказов</informationRegisters>
   <accumulationRegisters>AccumulationRegister.ОстаткиПродукции</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.ОстаткиМатериалов</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.ВзаиморасчетыСПоставщиками</accumulationRegisters>
 </mdclass:Configuration>
