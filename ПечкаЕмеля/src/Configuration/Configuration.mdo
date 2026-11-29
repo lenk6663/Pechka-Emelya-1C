@@ -66,6 +66,7 @@
   <documents>Document.ПриходнаяНакладная</documents>
   <documents>Document.ОплатаПоставщику</documents>
   <documents>Document.СпецификацияПродукции</documents>
+  <documents>Document.РасходнаяНакладная</documents>
   <enums>Enum.ВидыНоменклатуры</enums>
   <enums>Enum.ЕдиницыИзмерения</enums>
   <enums>Enum.УровниДоступа</enums>
@@ -77,4 +78,5 @@
   <accumulationRegisters>AccumulationRegister.ОстаткиПродукции</accumulationRegisters>
   <accumulationRegisters>AccumulationRegister.ОстаткиМатериалов</accumulationRegisters>
   <accumulationRegisters>AccumulationRegister.ВзаиморасчетыСПоставщиками</accumulationRegisters>
+  <accumulationRegisters>AccumulationRegister.СписаниеМатериаловВБрак</accumulationRegisters>
 </mdclass:Configuration>

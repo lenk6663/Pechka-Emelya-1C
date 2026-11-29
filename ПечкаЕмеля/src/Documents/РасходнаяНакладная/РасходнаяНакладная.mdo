@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8eff5b61-569a-5499-8096-84df3ff4b253">
+  <producedTypes>
+    <objectType typeId="39291bd9-f55c-51f2-8844-7eeeff5466b2" valueTypeId="52a36ee8-cf79-5dd2-8a71-6b3154d10e51"/>
+    <refType typeId="d935733d-8c92-5a9d-9d8b-1e2d061f5459" valueTypeId="e6aa1508-c9de-5bd3-81ba-a58514882794"/>
+    <selectionType typeId="3e6b8827-ef62-58fb-80e6-b83dc1ba0215" valueTypeId="6b7b4a24-d47b-5cf8-aacf-258c50883fdb"/>
+    <listType typeId="3d95b3e4-aeae-5d83-97db-48829e99b01c" valueTypeId="c672aa99-f1cd-5b67-89ab-3bdc0afcd761"/>
+    <managerType typeId="d8d63ff7-5fe0-572c-8c67-300395edcf78" valueTypeId="e763c10e-d5c6-513e-856d-a231c5d17c96"/>
+  </producedTypes>
+  <name>РасходнаяНакладная</name>
+  <synonym>
+    <key>ru</key>
+    <value>Расходная накладная</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.РасходнаяНакладная.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <basedOn>Document.ВыпускПродукции</basedOn>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <registerRecords>AccumulationRegister.ОстаткиМатериалов</registerRecords>
+  <registerRecords>AccumulationRegister.СписаниеМатериаловВБрак</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="3993b1c5-7f23-5d11-bf26-a992b09de275">
+    <name>ВыпускПродукции</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выпуск продукции</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ВыпускПродукции</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <tabularSections uuid="eef176a0-9c85-54b5-b515-0e7dba38a3ff">
+    <producedTypes>
+      <objectType typeId="6253d3f5-51fc-5eb4-8cdf-b06e5c8dcefd" valueTypeId="994714bf-c922-518a-9af4-5bb6b3af86d6"/>
+      <rowType typeId="8d5791fe-0104-5081-a49e-3d71022ba1be" valueTypeId="18bd77aa-56b5-50b8-a7df-aede7eacbabf"/>
+    </producedTypes>
+    <name>Материалы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Материалы</value>
+    </synonym>
+    <attributes uuid="914d4252-8412-5408-acc8-93694950fbfb">
+      <name>Материал</name>
+      <synonym>
+        <key>ru</key>
+        <value>Материал</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ПродукцияИМатериалы</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+    </attributes>
+    <attributes uuid="bc2e416b-813d-5fe0-928d-8bfba60c7a3c">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>3</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="c23683a4-1d86-5002-9419-c3399021de46">
+      <name>ВТомЧислеБрак</name>
+      <synonym>
+        <key>ru</key>
+        <value>В том числе брак</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>3</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="31418019-5504-51c1-8931-cbd28fe6cbff">
+      <name>Сумма</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сумма</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="31599313-be06-52e2-b12b-77c998e10bfe">
+      <name>СуммаБрак</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сумма брака</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

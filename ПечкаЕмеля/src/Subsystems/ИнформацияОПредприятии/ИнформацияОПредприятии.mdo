@@ -37,4 +37,6 @@
   <content>Document.ПриходнаяНакладная</content>
   <content>Document.ОплатаПоставщику</content>
   <content>Document.СпецификацияПродукции</content>
+  <content>AccumulationRegister.СписаниеМатериаловВБрак</content>
+  <content>Document.РасходнаяНакладная</content>
 </mdclass:Subsystem>

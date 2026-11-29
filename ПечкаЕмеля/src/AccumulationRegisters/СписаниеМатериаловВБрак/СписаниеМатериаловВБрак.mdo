@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="42a90306-b0c2-57f5-bb9d-d10f50d6048b">
+  <producedTypes>
+    <selectionType typeId="7cb3c2e3-aaf2-5514-8099-2c3f939901ec" valueTypeId="960e0d94-493d-5b57-821d-0e5bfb478498"/>
+    <listType typeId="bbdc86e0-e76e-572e-b817-624e2beb9415" valueTypeId="2d637e3d-2f98-52c6-b052-40417d4d0c47"/>
+    <managerType typeId="0a93f717-9378-5ea3-9d05-f5af8b0878db" valueTypeId="1f134618-5fc3-53e2-91b9-a49e5816e30a"/>
+    <recordSetType typeId="14c766f4-022d-500b-ab38-4f3eed2f2416" valueTypeId="f62e4565-b465-5627-9c08-379236de66c5"/>
+    <recordKeyType typeId="9ce0bbf1-6c4a-57b5-aa31-935375fb39e7" valueTypeId="7189e503-4062-58fe-8ee6-398a4adf20ce"/>
+    <recordType typeId="dbb3e4dc-4c91-5d35-9811-3bf2fb1513c7" valueTypeId="ad25371b-bfbc-5c51-a547-04a5f9b1c3e3"/>
+  </producedTypes>
+  <name>СписаниеМатериаловВБрак</name>
+  <synonym>
+    <key>ru</key>
+    <value>Списание материалов в брак</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <registerType>Turnovers</registerType>
+  <resources uuid="acf9637a-1571-51d8-9559-73b9df043d48">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>3</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="36a2dd32-3442-59f0-8f0b-42c2fae074ba">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="afc05abf-1f8c-5958-ad4f-39befad6eded">
+    <name>Материал</name>
+    <synonym>
+      <key>ru</key>
+      <value>Материал</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ПродукцияИМатериалы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </dimensions>
+</mdclass:AccumulationRegister>
