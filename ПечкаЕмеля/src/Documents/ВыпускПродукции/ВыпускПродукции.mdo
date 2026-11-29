@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2b1c3bbe-e077-5920-b34b-36693706cb7f">
+  <producedTypes>
+    <objectType typeId="dc9939a2-b8f3-567f-99a8-a2e886ac0cbf" valueTypeId="1df8a343-652d-5c2d-b35b-75ca46384920"/>
+    <refType typeId="462c7bdc-3617-5ec6-a72b-4943529a93ea" valueTypeId="e762f5b9-0178-5e6a-ac5e-e3f8b450646c"/>
+    <selectionType typeId="78242e16-6e25-54dc-b406-3cc30a6c6a65" valueTypeId="d37ca5ab-78ec-5e28-8bb7-81b7d5aa5445"/>
+    <listType typeId="e4e8aaf0-034a-5001-b006-4c30ea6a0b0b" valueTypeId="7a345456-c44b-5a1d-931b-c2a37b9176ed"/>
+    <managerType typeId="55a3e8c1-103b-52bb-a541-92b4a578ab62" valueTypeId="dc59b446-2395-5b60-b3fd-33985a0a6593"/>
+  </producedTypes>
+  <name>ВыпускПродукции</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выпуск продукции</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ВыпускПродукции.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <registerRecords>AccumulationRegister.ОстаткиПродукции</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <tabularSections uuid="dad3ac19-c220-56b7-84e8-483cab8ba3fb">
+    <producedTypes>
+      <objectType typeId="4ef6f948-9679-57bd-bf7c-c7c3932913be" valueTypeId="986c3386-c14e-5904-8899-634b58d3c8e4"/>
+      <rowType typeId="5cdccd86-9825-5028-ae05-3d2b245ee93b" valueTypeId="a7236a57-1bb0-5ab3-95cd-39ed8a8d037d"/>
+    </producedTypes>
+    <name>Товары</name>
+    <synonym>
+      <key>ru</key>
+      <value>Продукция</value>
+    </synonym>
+    <fillChecking>ShowError</fillChecking>
+    <attributes uuid="84bb8cf7-9818-504d-8413-0137bc791434">
+      <name>Продукция</name>
+      <synonym>
+        <key>ru</key>
+        <value>Продукция</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ПродукцияИМатериалы</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+    </attributes>
+    <attributes uuid="905c7fab-00d1-5fc6-99a0-8431bbccb6ae">
+      <name>Выпущено</name>
+      <synonym>
+        <key>ru</key>
+        <value>Выпущено</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>3</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+    <attributes uuid="e660ad5e-7ecf-5941-bc40-5721662422f6">
+      <name>Брак</name>
+      <synonym>
+        <key>ru</key>
+        <value>Брак</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>3</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>

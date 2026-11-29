@@ -61,6 +61,7 @@
   <catalogs>Catalog.ТранспортныеСредства</catalogs>
   <catalogs>Catalog.Сотрудники</catalogs>
   <documents>Document.ЗаказКлиента</documents>
+  <documents>Document.ВыпускПродукции</documents>
   <enums>Enum.ВидыНоменклатуры</enums>
   <enums>Enum.ЕдиницыИзмерения</enums>
   <enums>Enum.УровниДоступа</enums>
@@ -69,4 +70,5 @@
   <dataProcessors>DataProcessor.РабочееМестоМенеджераЗаказов</dataProcessors>
   <informationRegisters>InformationRegister.ЦеныПродукции</informationRegisters>
   <informationRegisters>InformationRegister.ШаблоныЗаказов</informationRegisters>
+  <accumulationRegisters>AccumulationRegister.ОстаткиПродукции</accumulationRegisters>
 </mdclass:Configuration>

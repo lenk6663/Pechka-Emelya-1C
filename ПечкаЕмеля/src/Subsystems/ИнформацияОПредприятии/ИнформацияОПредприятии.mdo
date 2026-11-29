@@ -29,4 +29,6 @@
   <content>CommonModule.ПодтверждениеЗаказов</content>
   <content>Report.НеподтвержденныеЗаказы</content>
   <content>Report.ЗаказаннаяПродукция</content>
+  <content>AccumulationRegister.ОстаткиПродукции</content>
+  <content>Document.ВыпускПродукции</content>
 </mdclass:Subsystem>
