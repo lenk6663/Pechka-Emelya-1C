@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="53afbd9e-93ea-55c5-b904-20790826a048">
+  <producedTypes>
+    <objectType typeId="f231c335-5e92-5ed1-b53e-09409ce67bec" valueTypeId="198b0958-b83b-5c0b-b853-9db8d332f291"/>
+    <managerType typeId="6ef19fb3-24d8-5e3e-a1c4-b077d2b4a00b" valueTypeId="a8b2c953-9767-5d40-a9f6-d116f33a5b4a"/>
+  </producedTypes>
+  <name>НеподтвержденныеЗаказы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Неподтвержденные заказы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.НеподтвержденныеЗаказы.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="b3f72702-48f2-5a6f-b519-c7a42db0c1b9">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>
