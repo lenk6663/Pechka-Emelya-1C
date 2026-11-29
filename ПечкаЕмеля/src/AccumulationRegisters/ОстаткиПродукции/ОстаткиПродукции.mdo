@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e0d1fe90-2084-50a3-8787-c2b7e73b3af7">
+  <producedTypes>
+    <selectionType typeId="58fbdf9c-57e6-5213-b134-56a2a9c839b3" valueTypeId="a163609d-6e3c-5c5c-9349-e4ad4cedee12"/>
+    <listType typeId="ce1c6cbe-9561-5c7c-9922-3a064667edac" valueTypeId="c6403923-1d29-5016-927c-ad8cb78bf111"/>
+    <managerType typeId="3ed90a60-eee2-5f05-b864-83a1fe9b16c0" valueTypeId="5d15b9f5-262a-50db-b46f-39e6db2fbf36"/>
+    <recordSetType typeId="ff99d4b6-fb20-5051-8b72-539b94a8cac4" valueTypeId="5a2b560a-5ae6-50d2-8dbd-0dcb80afbdcd"/>
+    <recordKeyType typeId="db32a69a-ad2c-5473-9b32-0fa89c3803b2" valueTypeId="7cbdd2da-7fce-5cff-95ac-f49e76e1e86e"/>
+    <recordType typeId="aded5412-5f37-5ab7-b33a-6825c0b5b986" valueTypeId="ad40b83d-80f8-5abc-adf4-1d217cc43f59"/>
+  </producedTypes>
+  <name>ОстаткиПродукции</name>
+  <synonym>
+    <key>ru</key>
+    <value>Остатки продукции</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="9b6f2c39-6014-5217-aef9-b5803d563313">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>3</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="2842280e-3665-5e36-931b-74cde05266bb">
+    <name>Продукция</name>
+    <synonym>
+      <key>ru</key>
+      <value>Продукция</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ПродукцияИМатериалы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </dimensions>
+</mdclass:AccumulationRegister>
