@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="aa283092-c8e0-534e-becf-29dbbe7bde87">
+  <producedTypes>
+    <selectionType typeId="256c5c83-6757-554f-b533-199e6e01aab5" valueTypeId="5528a869-d487-5c86-80c2-99d8fa809b12"/>
+    <listType typeId="11bcf329-780d-5909-9685-edc836b8cbf6" valueTypeId="ef85a0c9-a7bb-5e06-beae-37f6bb92e0d5"/>
+    <managerType typeId="9bdba10e-2777-5747-8338-32699ed83631" valueTypeId="59c7ff57-a2ee-59c5-9f92-e71157371402"/>
+    <recordSetType typeId="db1d7f2d-9e75-5225-871f-1e4005ab4b88" valueTypeId="1f1674dd-3407-50c0-9132-afb0da2c23de"/>
+    <recordKeyType typeId="9103c528-41a4-5185-9789-518c9052668c" valueTypeId="b1b73567-aeed-5a77-bdb5-f3f1c846c929"/>
+    <recordType typeId="da0c6973-9eab-545b-8d62-4e8b54c83c09" valueTypeId="75cd81ee-c8e6-5173-ab62-8a4f31adbc1c"/>
+  </producedTypes>
+  <name>ВзаиморасчетыСКлиентами</name>
+  <synonym>
+    <key>ru</key>
+    <value>Взаиморасчеты с клиентами</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="e20e9d6f-6568-5bf6-8a07-9cc9baa71780">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма долга</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="4df9ec53-bac7-5d2e-904e-a731e8b62f61">
+    <name>Клиент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Клиент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Клиенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </dimensions>
+</mdclass:AccumulationRegister>

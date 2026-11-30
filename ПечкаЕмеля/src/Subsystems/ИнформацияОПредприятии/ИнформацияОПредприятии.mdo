@@ -39,4 +39,7 @@
   <content>Document.СпецификацияПродукции</content>
   <content>AccumulationRegister.СписаниеМатериаловВБрак</content>
   <content>Document.РасходнаяНакладная</content>
+  <content>AccumulationRegister.ВзаиморасчетыСКлиентами</content>
+  <content>Document.ОтгрузкаКлиенту</content>
+  <content>Document.ОплатаКлиента</content>
 </mdclass:Subsystem>
