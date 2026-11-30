@@ -42,4 +42,7 @@
   <content>AccumulationRegister.ВзаиморасчетыСКлиентами</content>
   <content>Document.ОтгрузкаКлиенту</content>
   <content>Document.ОплатаКлиента</content>
+  <content>Report.ВзаиморасчетыСКонтрагентами</content>
+  <content>Report.ОтчетОМатериалах</content>
+  <content>Report.ОтчетОПродукции</content>
 </mdclass:Subsystem>
