@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="82de94e1-a880-598d-896a-abc2e15cc201">
+  <producedTypes>
+    <objectType typeId="756fc384-7df8-5c8a-984a-51fa84bc0c14" valueTypeId="51d7ec95-f74c-589e-9dd1-dc0453164201"/>
+    <managerType typeId="6f510bd4-8d91-5adb-9374-e88a4591e669" valueTypeId="561d6ad7-cc6a-5dad-9d9c-0a16bfb8ad5a"/>
+  </producedTypes>
+  <name>ВзаиморасчетыСКонтрагентами</name>
+  <synonym>
+    <key>ru</key>
+    <value>Взаиморасчеты с покупателями и поставщиками</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ВзаиморасчетыСКонтрагентами.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="87187eab-066e-5945-b4e7-caf54845dec7">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

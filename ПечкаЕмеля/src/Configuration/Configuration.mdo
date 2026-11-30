@@ -74,6 +74,9 @@
   <enums>Enum.УровниДоступа</enums>
   <reports>Report.НеподтвержденныеЗаказы</reports>
   <reports>Report.ЗаказаннаяПродукция</reports>
+  <reports>Report.ВзаиморасчетыСКонтрагентами</reports>
+  <reports>Report.ОтчетОМатериалах</reports>
+  <reports>Report.ОтчетОПродукции</reports>
   <dataProcessors>DataProcessor.РабочееМестоМенеджераЗаказов</dataProcessors>
   <informationRegisters>InformationRegister.ЦеныПродукции</informationRegisters>
   <informationRegisters>InformationRegister.ШаблоныЗаказов</informationRegisters>
