@@ -45,4 +45,5 @@
   <content>Report.ВзаиморасчетыСКонтрагентами</content>
   <content>Report.ОтчетОМатериалах</content>
   <content>Report.ОтчетОПродукции</content>
+  <content>Document.РегистрацияМаршрута</content>
 </mdclass:Subsystem>

@@ -69,6 +69,7 @@
   <documents>Document.РасходнаяНакладная</documents>
   <documents>Document.ОтгрузкаКлиенту</documents>
   <documents>Document.ОплатаКлиента</documents>
+  <documents>Document.РегистрацияМаршрута</documents>
   <enums>Enum.ВидыНоменклатуры</enums>
   <enums>Enum.ЕдиницыИзмерения</enums>
   <enums>Enum.УровниДоступа</enums>

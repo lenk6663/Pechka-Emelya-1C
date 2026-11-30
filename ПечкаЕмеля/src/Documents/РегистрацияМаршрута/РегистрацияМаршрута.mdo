@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="25efcb63-787f-5c26-84ab-7a9eb2d577b6">
+  <producedTypes>
+    <objectType typeId="d67a6d6e-38e3-5929-9962-a4e61f0aec5d" valueTypeId="b56f171c-9f63-58bb-82be-1f11320b32ee"/>
+    <refType typeId="1335736a-9fdb-5ad9-a8b3-14d1520e0441" valueTypeId="876b492f-b3da-5489-a02e-20d4ca35142c"/>
+    <selectionType typeId="f295e83b-b14a-5139-868c-4056cde7716b" valueTypeId="d7451d9f-954f-5b29-ba57-5b9b11bb20ef"/>
+    <listType typeId="40d3cc8f-bc7f-521a-972e-9f1325f17464" valueTypeId="208fecda-e30b-5c40-985f-10ae5438ee2e"/>
+    <managerType typeId="f00049c7-4d39-51b9-9d47-026109766976" valueTypeId="9158c1ad-43a7-5f9d-a868-cd2ec3b6e59f"/>
+  </producedTypes>
+  <name>РегистрацияМаршрута</name>
+  <synonym>
+    <key>ru</key>
+    <value>Регистрация маршрута</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.РегистрацияМаршрута.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.РегистрацияМаршрута.Form.ФормаДокумента</defaultObjectForm>
+  <posting>Deny</posting>
+  <realTimePosting>Deny</realTimePosting>
+  <attributes uuid="deb7ef5f-f65f-5352-aeba-7f3099db99f1">
+    <name>ТранспортноеСредство</name>
+    <synonym>
+      <key>ru</key>
+      <value>Транспортное средство</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ТранспортныеСредства</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="a75f505b-6a1e-56b4-8fff-8ee7759d951a">
+    <name>Вместимость</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вместимость, кг</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="5d7910e2-9125-5ec7-9b0b-1d6d94b0bbe6">
+    <name>ДатаОтгрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата отгрузки</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="b63b7a89-264c-56f5-bdbc-4c81fbe012a9">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="f2b62f91-c701-5026-81e4-bbf9a7a77235">
+    <producedTypes>
+      <objectType typeId="d897c132-dda3-53c8-ab2c-e95e1993d235" valueTypeId="7976275f-ae2f-5ba8-970e-935a01ce9f83"/>
+      <rowType typeId="5c3e22fa-1849-5182-9c68-2c3a08c76572" valueTypeId="05bdbd2f-905d-5f5f-b939-4a8708af091b"/>
+    </producedTypes>
+    <name>Маршруты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Маршруты</value>
+    </synonym>
+    <fillChecking>ShowError</fillChecking>
+    <attributes uuid="0d474cee-dc6e-5d98-830f-91cc0040e763">
+      <name>Маршрут</name>
+      <synonym>
+        <key>ru</key>
+        <value>Маршрут</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Маршруты</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+    </attributes>
+  </tabularSections>
+  <tabularSections uuid="4f56f5c1-ebea-55f0-ab7f-ee4259ed5289">
+    <producedTypes>
+      <objectType typeId="df7bcb35-e40e-5c96-8f26-d6ddb80ba185" valueTypeId="50b4edfd-c4de-57b8-be79-2cbc66b0f9c7"/>
+      <rowType typeId="575e2b54-374b-5fd4-9dec-09e6577feda2" valueTypeId="1a7e30da-2f0c-5b52-bec4-18edfb425bfd"/>
+    </producedTypes>
+    <name>Отгрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отгрузки клиентам</value>
+    </synonym>
+    <attributes uuid="5f52e0a0-81dc-5cc8-b461-32d7a17d12b5">
+      <name>ОтгрузкаКлиенту</name>
+      <synonym>
+        <key>ru</key>
+        <value>Отгрузка клиенту</value>
+      </synonym>
+      <type>
+        <types>DocumentRef.ОтгрузкаКлиенту</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <fillChecking>ShowError</fillChecking>
+    </attributes>
+    <attributes uuid="a18a4448-cab8-5992-b5a4-fea77a4b97d0">
+      <name>Вес</name>
+      <synonym>
+        <key>ru</key>
+        <value>Вес, кг</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>3</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+    </attributes>
+  </tabularSections>
+</mdclass:Document>
